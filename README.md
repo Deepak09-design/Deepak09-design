@@ -1,70 +1,77 @@
 
+<!-- ======================================================
+     DEEPAK GOUDA | AWS CLOUD & DEVOPS PROFILE
+     GitHub: Deepak09-design
+======================================================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,35:232F3E,70:7B42BC,100:FF9900&height=230&section=header&text=DEEPAK%20GOUDA&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AWS%20CLOUD%20%7C%20DEVOPS%20%7C%20AUTOMATION&descSize=19&descAlignY=60" width="100%" alt="Deepak Gouda"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=FF9900&center=true&vCenter=true&width=850&lines=Aspiring+AWS+Cloud+%26+DevOps+Engineer;Building+Cloud+Infrastructure+with+Terraform;Automating+Deployments+with+CI%2FCD;Docker+%7C+Kubernetes+%7C+Linux;Prometheus+%7C+Grafana+%7C+Monitoring;Learning+Today.+Building+Tomorrow." alt="Typing animation"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080D1A,35:232F3E,70:7B42BC,100:FF9900&text=DEEPAK%20GOUDA&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=AWS%20CLOUD%20%7C%20DEVOPS%20%7C%20INFRASTRUCTURE%20AUTOMATION&descSize=17&descAlignY=60&animation=fadeIn" alt="Deepak Gouda banner"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=FF9900&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+profile;Aspiring+AWS+Cloud+%26+DevOps+Engineer;Building+and+automating+cloud+infrastructure;Terraform+%7C+Linux+%7C+CI%2FCD;Docker+%7C+Kubernetes+%7C+Automation;Prometheus+%7C+Grafana+%7C+Monitoring;Learn.+Build.+Automate.+Improve." alt="Dynamic typing animation"/>
+
+<br/><br/>
+
 <a href="https://github.com/Deepak09-design">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/deepak-gouda-38805731a/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <img src="https://komarev.com/ghpvc/?username=Deepak09-design&style=for-the-badge&color=7B42BC&label=PROFILE+VIEWS"/>
 
-</div>
+<br/><br/>
 
----
-
-<h2 align="center">👨‍💻 ABOUT ME</h2>
-
-Hi, I'm **Deepak Gouda**, an aspiring **AWS Cloud & DevOps Engineer** passionate about cloud computing, infrastructure automation, CI/CD, and monitoring.
-
-- 🎓 Engineering graduate – Parala Maharaja Engineering College (2026)
-- ☁️ Exploring AWS cloud services and architecture
-- 🏗️ Practising Infrastructure as Code using Terraform
-- ⚙️ Learning DevOps automation and CI/CD pipelines
-- 📊 Building monitoring solutions using Prometheus and Grafana
-- 🎯 Interested in entry-level AWS Cloud / DevOps opportunities
-
-<div align="center">
-
-**BUILD • AUTOMATE • DEPLOY • MONITOR**
+**☁️ CLOUD &nbsp; • &nbsp; ⚙️ AUTOMATION &nbsp; • &nbsp; 🚀 CONTINUOUS IMPROVEMENT**
 
 </div>
 
 ---
 
-<h2 align="center">☁️ TECHNOLOGY STACK</h2>
+## 👨‍💻 About Me
+
+Hello! I'm **Deepak Gouda**, an aspiring **AWS Cloud & DevOps Engineer** interested in building reliable cloud infrastructure, automating deployments, and monitoring applications.
+
+- 🎓 Engineering graduate — Parala Maharaja Engineering College (2026)
+- ☁️ Exploring AWS cloud architecture and services
+- 🏗️ Practising Infrastructure as Code with Terraform
+- 🔄 Building CI/CD workflows and deployment automation
+- 📊 Exploring monitoring and observability
+- 🎯 Interested in entry-level Cloud / DevOps opportunities
+
+> My approach: Learn the technology, build a practical project, understand how it works, and improve it.
+
+---
+
+## ☁️ Technology Stack
 
 <div align="center">
 
 **CLOUD & INFRASTRUCTURE**
 
-<img src="https://skillicons.dev/icons?i=aws,terraform,linux" alt="AWS Terraform Linux"/>
+<img src="https://skillicons.dev/icons?i=aws,terraform,linux&theme=dark" alt="AWS Terraform Linux"/>
 
 **DEVOPS & AUTOMATION**
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,githubactions" alt="DevOps tools"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,jenkins,githubactions&theme=dark" alt="DevOps tools"/>
 
-**PROGRAMMING & VERSION CONTROL**
+**PROGRAMMING & DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=python,bash,git,github,vscode" alt="Programming tools"/>
+<img src="https://skillicons.dev/icons?i=python,bash,git,github,vscode&theme=dark" alt="Programming and development"/>
 
 **MONITORING & OBSERVABILITY**
 
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Monitoring tools"/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" alt="Monitoring tools"/>
 
 </div>
 
 <details>
-<summary><b>📋 Complete Technical Skills</b></summary>
+<summary><b>Explore my technical skills</b></summary>
 
 | Category | Technologies |
-|---|---|
+|:---|:---|
 | Cloud | AWS |
 | AWS Services | EC2, VPC, IAM, S3, Lambda, API Gateway, DynamoDB, Cognito, CloudFront |
 | Infrastructure as Code | Terraform |
@@ -80,69 +87,78 @@ Hi, I'm **Deepak Gouda**, an aspiring **AWS Cloud & DevOps Engineer** passionate
 
 ---
 
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🛒 NOVA STORE</h3>
+<div align="center">
 
-<p align="center">
-<b>Serverless E-Commerce Application</b>
-</p>
+### 🛒 NOVA STORE
 
-A full-stack e-commerce application built using AWS serverless services with frontend deployment automation.
+**AWS SERVERLESS E-COMMERCE**
 
-**Key Work:**
-- AWS serverless application architecture
-- User authentication with Cognito
-- API integration using API Gateway and Lambda
-- DynamoDB application data storage
-- Frontend hosting with S3 and CloudFront
+<img src="https://img.shields.io/badge/AWS-Cloud%20Application-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+
+</div>
+
+A full-stack e-commerce application built using AWS serverless services, with frontend deployment automation.
+
+**Highlights**
+
+- Serverless application architecture
+- Cognito authentication integration
+- API Gateway and Lambda
+- DynamoDB application storage
+- S3 and CloudFront hosting
 - GitHub Actions deployment workflow
 
-**Technologies:**
+**Stack**
 
 `AWS` `Lambda` `API Gateway` `Cognito` `DynamoDB` `S3` `CloudFront` `Terraform`
 
-<p align="center">
-<a href="https://github.com/Deepak09-design/nova-store-serverless-ecommerce">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://dgl7ebvdwpyj2.cloudfront.net">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</a>
-</p>
+<div align="center">
+
+[![Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/Deepak09-design/nova-store-serverless-ecommerce)
+
+[![Live Demo](https://img.shields.io/badge/LIVE%20WEBSITE-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://dgl7ebvdwpyj2.cloudfront.net)
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">📊 AWS MONITORING</h3>
+<div align="center">
 
-<p align="center">
-<b>Prometheus & Grafana Monitoring</b>
-</p>
+### 📊 AWS MONITORING
 
-An infrastructure monitoring project focused on collecting metrics, visualizing system health, and configuring alert notifications.
+**PROMETHEUS & GRAFANA**
 
-**Key Work:**
+<img src="https://img.shields.io/badge/MONITORING-Observability-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
+
+</div>
+
+An infrastructure monitoring project focused on metrics collection, visualization, and alerting.
+
+**Highlights**
+
 - Two-instance monitoring architecture
 - Prometheus metrics collection
-- Grafana monitoring dashboards
+- Grafana dashboard visualization
 - Alertmanager alert routing
 - Slack notification workflow
-- Linux-based monitoring setup
+- Linux-based monitoring environment
 
-**Technologies:**
+**Stack**
 
 `AWS EC2` `Prometheus` `Grafana` `Alertmanager` `Linux` `Slack`
 
-<p align="center">
-<a href="https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
+<div align="center">
+
+[![Repository](https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring)
+
+</div>
 
 </td>
 </tr>
@@ -150,69 +166,60 @@ An infrastructure monitoring project focused on collecting metrics, visualizing 
 
 ---
 
-<h2 align="center">📊 GITHUB STATISTICS</h2>
+## 📈 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Deepak09-design&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepak09-design&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Deepak09-design&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepak09-design&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Deepak09-design&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img width="72%" src="https://streak-stats.demolab.com?user=Deepak09-design&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+## 📅 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Deepak09-design&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ff9900&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Deepak09-design&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ff9900&area=true&hide_border=true" alt="Contribution activity graph"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://raw.githubusercontent.com/Deepak09-design/Deepak09-design/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+<img width="100%" src="https://raw.githubusercontent.com/Deepak09-design/Deepak09-design/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
 
 </div>
 
 ---
 
-<h2 align="center">🎯 CURRENT LEARNING JOURNEY</h2>
+## 🎯 Currently Learning
 
 <div align="center">
 
-| Learning Area | Focus |
-|---|---|
-| ☁️ AWS | Cloud architecture & security |
+| Focus Area | Learning Goal |
+|:---|:---|
+| ☁️ AWS | Architecture and cloud security |
 | 🏗️ Terraform | Infrastructure automation |
 | ☸️ Kubernetes | Container orchestration |
-| 🔄 CI/CD | Automated deployment |
-| 📊 Observability | Monitoring & alerting |
+| 🔄 CI/CD | Automated deployment pipelines |
+| 📊 Observability | Monitoring and alerting |
 | 🐍 Python | Automation scripting |
 
 </div>
 
 ---
 
-<h2 align="center">🏆 WHAT I BELIEVE IN</h2>
+## 🤝 Let's Connect
 
 <div align="center">
 
-**Consistency • Practical Learning • Automation • Continuous Improvement**
+**Interested in cloud computing, DevOps, automation, and learning together? Let's connect!**
 
-*Every project is an opportunity to learn something new.*
-
-</div>
-
----
-
-<h2 align="center">🤝 LET'S CONNECT</h2>
-
-<div align="center">
-
-I'm interested in connecting with cloud engineers, DevOps professionals, developers, and recruiters.
+<br/>
 
 <a href="https://www.linkedin.com/in/deepak-gouda-38805731a/">
 <img src="https://img.shields.io/badge/LinkedIn-Deepak%20Gouda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -228,8 +235,8 @@ I'm interested in connecting with cloud engineers, DevOps professionals, develop
 
 <br/>
 
-*Thanks for visiting my profile! Keep learning. Keep building. Keep growing.* 🚀
+*Build with purpose. Automate with confidence. Keep improving.* 🚀
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,50:7B42BC,100:0B132B&height=120&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FF9900,50:7B42BC,100:080D1A&section=footer" width="100%" alt="Profile footer"/>
