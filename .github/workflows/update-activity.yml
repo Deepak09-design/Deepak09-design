@@ -2,11 +2,15 @@ name: Update README activity
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours
+    - cron: "0 1 * * *"   # once a day
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: readme-update
+  cancel-in-progress: false
 
 jobs:
   update-activity:
