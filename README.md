@@ -70,6 +70,7 @@ sequenceDiagram
 <a href="https://dgl7ebvdwpyj2.cloudfront.net"><img src="https://img.shields.io/website?url=https%3A%2F%2Fdgl7ebvdwpyj2.cloudfront.net&up_message=Live%20Demo&down_message=Site%20Down&label=&style=for-the-badge&logo=amazonaws&logoColor=white" alt="Live demo status"/></a>
 
 <!--START_SECTION:status-->
+**Nova Store:** 🔴 Unreachable · checked 09 Dec 2026, 11:26 UTC
 <!--END_SECTION:status-->
 
 ---
@@ -131,6 +132,14 @@ I practise Terraform in small daily steps and I'm extending it into **OpenTofu**
 ## 🗂️ Latest Repositories
 
 <!--START_SECTION:repos-->
+| Repository | About | Language | ⭐ | Last push |
+|---|---|---|---|---|
+| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) |  | HCL | 0 | 2026-12-09 |
+| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 0 | 2026-12-08 |
+| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | - | 0 | 2026-12-07 |
+| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) |  | - | 0 | 2026-12-06 |
+| [nova-store-serverless-ecommerce](https://github.com/Deepak09-design/nova-store-serverless-ecommerce) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 0 | 2026-11-29 |
+| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) |  | Python | 0 | 2026-11-17 |
 <!--END_SECTION:repos-->
 
 ## ⚡ Recent Activity
@@ -167,6 +176,7 @@ I practise Terraform in small daily steps and I'm extending it into **OpenTofu**
 <a href="mailto:deepakgouda900@gmail.com"><img src="https://img.shields.io/badge/Email-deepakgouda900@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <!--START_SECTION:updated-->
+<sub>Last auto-updated: 09 Dec 2026, 11:26 UTC</sub>
 <!--END_SECTION:updated-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:2c5364,50:203a43,100:0f2027&section=footer" width="100%" alt="Footer"/>
