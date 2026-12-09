@@ -97,7 +97,14 @@ A commerce application built around managed AWS services for authentication, API
 **RECENTLY UPDATED REPOSITORIES**
 
 <!--START_SECTION:repos-->
-_Repository feed initializes after the first successful workflow run._
+| Repository | What it is | Language | Last push |
+|---|---|---|---|
+| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 2 hr ago |
+| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 1 days ago |
+| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 1 days ago |
+| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 3 days ago |
+| [nova-store-serverless-ecommerce](https://github.com/Deepak09-design/nova-store-serverless-ecommerce) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 9 days ago |
+| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) | Project repository | Python | 21 days ago |
 <!--END_SECTION:repos-->
 
 **RECENT PUBLIC ACTIVITY**
