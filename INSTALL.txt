@@ -1,0 +1,29 @@
+DEEPAK GOUDA — COMPLETE GITHUB PROFILE PACKAGE
+
+1. Extract this ZIP.
+2. Open your existing local profile repository folder in VS Code.
+3. Replace README.md and replace/add the assets, scripts, and .github folders
+   with the matching folders from this package. Do not delete your .git folder.
+4. In GitHub, open your profile repository:
+   Settings > Actions > General > Workflow permissions
+   Select Read and write permissions, then Save.
+5. In the VS Code terminal (Git Bash), from the repository root run:
+
+   git add README.md assets scripts .github/workflows
+   git commit -m "Create premium dynamic engineering profile"
+   git push origin main
+
+6. Open GitHub > repository > Actions. Run each workflow manually once:
+   - Refresh Repository Feed
+   - Refresh Public Activity Feed
+   - Generate Contribution Snake
+
+7. Wait for successful runs and refresh your profile page.
+
+NOTES
+- Keep the .git folder in your existing repository.
+- Scheduled feeds use public GitHub API data and the built-in GITHUB_TOKEN.
+- GitHub stats, streak, visitor counter and skill icons are third-party images.
+  Their availability depends on their respective providers.
+- Public activity may be empty when there are no recent public events.
+- This package does not install dependencies or require a paid service.

@@ -1,27 +1,34 @@
-name: Update README activity
-
+name: Refresh Public Activity Feed
 on:
   schedule:
-    - cron: "0 1 * * *"   # once a day
+    - cron: "29 1 * * *"
   workflow_dispatch:
-
+  push:
+    branches: [main]
+    paths: ["scripts/update_readme.py", ".github/workflows/update-activity.yml"]
 permissions:
   contents: write
-
 concurrency:
-  group: readme-update
+  group: profile-readme-updates
   cancel-in-progress: false
-
 jobs:
-  update-activity:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - uses: jamesgeorge007/github-activity-readme@master
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Update public activity feed
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: "chore: update recent activity"
-          MAX_LINES: 6
-          TARGET_FILE: README.md
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/update_readme.py activity
+      - name: Commit feed when changed
+        run: |
+          if git diff --quiet -- README.md; then echo "No activity feed changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh activity feed"
+          git push
