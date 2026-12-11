@@ -107,12 +107,12 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 <!--START_SECTION:repos-->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
-| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 48 min ago |
-| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 2 days ago |
-| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 2 days ago |
-| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 4 days ago |
-| [nova-store-serverless-ecommerce](https://github.com/Deepak09-design/nova-store-serverless-ecommerce) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 10 days ago |
-| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) | Project repository | Python | 23 days ago |
+| [nova-store-serverless-ecommerce](https://github.com/Deepak09-design/nova-store-serverless-ecommerce) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 9 hr ago |
+| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 1 days ago |
+| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 3 days ago |
+| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 3 days ago |
+| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 5 days ago |
+| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) | Project repository | Python | 24 days ago |
 <!--END_SECTION:repos-->
 
 ### Recent Activity
