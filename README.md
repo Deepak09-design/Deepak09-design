@@ -118,13 +118,13 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-- **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 2 days ago
-- **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 3 days ago
-- **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 3 days ago
-- **Created branch** in [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) · 3 days ago
+- **Pushed 0 commits to `main`** in [nova-store-serverless-ecommerce](https://github.com/Deepak09-design/nova-store-serverless-ecommerce) · 1 days ago
+- **Pushed 0 commits to `main`** in [terraform-practice](https://github.com/Deepak09-design/terraform-practice) · 2 days ago
 - **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 3 days ago
 - **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 3 days ago
 - **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 3 days ago
+- **Created branch** in [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) · 4 days ago
+- **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 4 days ago
 <!--END_SECTION:activity-->
 
 ---
