@@ -107,12 +107,12 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 <!--START_SECTION:repos-->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
-| [nova-store-serverless-ecommerce](https://github.com/Deepak09-design/nova-store-serverless-ecommerce) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 1 days ago |
 | [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 2 days ago |
-| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 4 days ago |
-| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 4 days ago |
-| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 6 days ago |
-| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) | Project repository | Python | 25 days ago |
+| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 5 days ago |
+| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 5 days ago |
+| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 7 days ago |
+| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) | Project repository | Python | 26 days ago |
+| [python-jenkins-cicd](https://github.com/Deepak09-design/python-jenkins-cicd) | Project repository | Python | 09 Nov 2026 |
 <!--END_SECTION:repos-->
 
 ### Recent Activity
