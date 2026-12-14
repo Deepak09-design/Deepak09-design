@@ -107,11 +107,11 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 <!--START_SECTION:repos-->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
-| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 2 days ago |
-| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 5 days ago |
-| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 5 days ago |
-| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 7 days ago |
-| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) | Project repository | Python | 26 days ago |
+| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 4 days ago |
+| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 6 days ago |
+| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 6 days ago |
+| [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 8 days ago |
+| [github-actions-ecr-cicd](https://github.com/Deepak09-design/github-actions-ecr-cicd) | Project repository | Python | 27 days ago |
 | [python-jenkins-cicd](https://github.com/Deepak09-design/python-jenkins-cicd) | Project repository | Python | 09 Nov 2026 |
 <!--END_SECTION:repos-->
 
