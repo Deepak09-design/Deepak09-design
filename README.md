@@ -107,11 +107,11 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 <!--START_SECTION:repos-->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
-| [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) | Event-driven AWS EC2 automation using Lambda and Ansible | HCL | 19 hr ago |
-| [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 5 days ago |
-| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 5 days ago |
+| [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) | Event-driven AWS EC2 automation using Lambda and Ansible | HCL | 1 days ago |
+| [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 6 days ago |
+| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 6 days ago |
 | [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 8 days ago |
-| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 8 days ago |
+| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 9 days ago |
 | [GEN-AI](https://github.com/Deepak09-design/GEN-AI) | Project repository | — | 10 days ago |
 <!--END_SECTION:repos-->
 
