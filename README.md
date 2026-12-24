@@ -107,12 +107,12 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 <!--START_SECTION:repos-->
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
-| [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) | Event-driven AWS EC2 automation using Lambda and Ansible | HCL | 3 days ago |
-| [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) | Project repository | JavaScript | 5 days ago |
-| [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 12 days ago |
-| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 12 days ago |
-| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 14 days ago |
-| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 15 days ago |
+| [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) | Event-driven AWS EC2 automation using Lambda and Ansible | HCL | 4 days ago |
+| [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) | Project repository | JavaScript | 6 days ago |
+| [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) | Full-stack serverless e-commerce application using AWS, React, Lambda, DynamoDB, Aurora, OpenSearch, Docker and DevOps automation. | JavaScript | 13 days ago |
+| [terraform-practice](https://github.com/Deepak09-design/terraform-practice) | Project repository | HCL | 13 days ago |
+| [deepak-portfolio](https://github.com/Deepak09-design/deepak-portfolio) | AWS Cloud & DevOps Engineer Portfolio | CSS | 15 days ago |
+| [aws-prometheus-grafana-monitoring](https://github.com/Deepak09-design/aws-prometheus-grafana-monitoring) | AWS EC2 Monitoring using Prometheus, Grafana and Slack | — | 16 days ago |
 <!--END_SECTION:repos-->
 
 ### Recent Activity
