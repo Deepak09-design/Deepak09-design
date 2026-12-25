@@ -118,13 +118,13 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-- **Pushed 0 commits to `main`** in [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) · 4 days ago
-- **Created branch** in [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) · 6 days ago
-- **Pushed 0 commits to `main`** in [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) · 13 days ago
-- **Pushed 0 commits to `main`** in [terraform-practice](https://github.com/Deepak09-design/terraform-practice) · 13 days ago
-- **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 14 days ago
-- **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 15 days ago
-- **Pushed 0 commits to `main`** in [Deepak09-design](https://github.com/Deepak09-design/Deepak09-design) · 15 days ago
+- **Forked a repository** in [EKS-Terraform](https://github.com/CloudTechDevOps/EKS-Terraform) · 12 hr ago
+- **Forked a repository** in [Azure-app-service-deployment](https://github.com/CloudTechDevOps/Azure-app-service-deployment) · 12 hr ago
+- **Forked a repository** in [AKS-terraform](https://github.com/CloudTechDevOps/AKS-terraform) · 12 hr ago
+- **Pushed 0 commits to `main`** in [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) · 5 days ago
+- **Created branch** in [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) · 7 days ago
+- **Pushed 0 commits to `main`** in [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) · 14 days ago
+- **Pushed 0 commits to `main`** in [terraform-practice](https://github.com/Deepak09-design/terraform-practice) · 14 days ago
 <!--END_SECTION:activity-->
 
 ---
