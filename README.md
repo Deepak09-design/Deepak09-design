@@ -118,13 +118,13 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-- **Forked a repository** in [EKS-Terraform](https://github.com/CloudTechDevOps/EKS-Terraform) · 2 days ago
-- **Forked a repository** in [Azure-app-service-deployment](https://github.com/CloudTechDevOps/Azure-app-service-deployment) · 2 days ago
-- **Forked a repository** in [AKS-terraform](https://github.com/CloudTechDevOps/AKS-terraform) · 2 days ago
-- **Pushed 0 commits to `main`** in [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) · 7 days ago
-- **Created branch** in [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) · 9 days ago
-- **Pushed 0 commits to `main`** in [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) · 16 days ago
-- **Pushed 0 commits to `main`** in [terraform-practice](https://github.com/Deepak09-design/terraform-practice) · 16 days ago
+- **Pushed 0 commits to `main`** in [CareFlow-Hospital-Management-System](https://github.com/Deepak09-design/CareFlow-Hospital-Management-System) · 1 days ago
+- **Forked a repository** in [EKS-Terraform](https://github.com/CloudTechDevOps/EKS-Terraform) · 3 days ago
+- **Forked a repository** in [Azure-app-service-deployment](https://github.com/CloudTechDevOps/Azure-app-service-deployment) · 3 days ago
+- **Forked a repository** in [AKS-terraform](https://github.com/CloudTechDevOps/AKS-terraform) · 3 days ago
+- **Pushed 0 commits to `main`** in [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) · 8 days ago
+- **Created branch** in [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) · 10 days ago
+- **Pushed 0 commits to `main`** in [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) · 17 days ago
 <!--END_SECTION:activity-->
 
 ---
