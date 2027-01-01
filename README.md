@@ -118,13 +118,13 @@ I enjoy turning concepts into hands-on projects — from provisioning cloud infr
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-- **Forked a repository** in [EKS-Terraform](https://github.com/CloudTechDevOps/EKS-Terraform) · 6 days ago
-- **Forked a repository** in [Azure-app-service-deployment](https://github.com/CloudTechDevOps/Azure-app-service-deployment) · 6 days ago
-- **Forked a repository** in [AKS-terraform](https://github.com/CloudTechDevOps/AKS-terraform) · 6 days ago
-- **Pushed 0 commits to `main`** in [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) · 11 days ago
-- **Created branch** in [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) · 13 days ago
-- **Pushed 0 commits to `main`** in [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) · 20 days ago
-- **Pushed 0 commits to `main`** in [terraform-practice](https://github.com/Deepak09-design/terraform-practice) · 20 days ago
+- **Forked a repository** in [EKS-Terraform](https://github.com/CloudTechDevOps/EKS-Terraform) · 7 days ago
+- **Forked a repository** in [Azure-app-service-deployment](https://github.com/CloudTechDevOps/Azure-app-service-deployment) · 7 days ago
+- **Forked a repository** in [AKS-terraform](https://github.com/CloudTechDevOps/AKS-terraform) · 7 days ago
+- **Pushed 0 commits to `main`** in [aws-lambda-ansible-automation](https://github.com/Deepak09-design/aws-lambda-ansible-automation) · 12 days ago
+- **Created branch** in [gcp-cloudpulse-operations-platform](https://github.com/Deepak09-design/gcp-cloudpulse-operations-platform) · 14 days ago
+- **Pushed 0 commits to `main`** in [aws-serverless-ecommerce-platform](https://github.com/Deepak09-design/aws-serverless-ecommerce-platform) · 21 days ago
+- **Pushed 0 commits to `main`** in [terraform-practice](https://github.com/Deepak09-design/terraform-practice) · 21 days ago
 <!--END_SECTION:activity-->
 
 ---
